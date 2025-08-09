@@ -1,0 +1,215 @@
+/* style.css*/ 
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333; /* Dark gray text */
+    background-color: #f8f8f8; /* Light gray background*/
+}
+
+header {
+    position: fixed;
+    background-color: #333; /* Dark header */
+    color: #fff;  /* White text in header */
+    padding: 1rem 0;
+    text-align: center; /* Center the navigation */
+    width: 100%;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    display: inline;
+    margin: 0 1rem;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+}
+nav ul li a:hover,
+nav ul li a.active {
+    color: brown;
+    padding: 2px 5px;
+    border-radius: 5px;
+}
+nav ul li a.active::after,
+nav ul li a:hover::after {
+    content: "";
+    width: 30%;
+    height: 2px;
+    background-color: #fff;
+    position: absolute;
+    bottom: -4px;
+    left: 25px;
+}
+
+#hero {
+    display: flex;
+    align-items: center;
+    padding: 4rem 0;
+    background-color: #e0e0e0; /* Slightly lighter background for hero section */
+}
+
+.hero-content {
+  flex: 1; /* Takes up available space */
+  padding: 20px;
+}
+.hero-content h1 {
+    font-size: 60px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+span {
+    color: darksalmon;
+}
+
+.hero-image {
+  flex: 1; /* Takes up available space */
+  text-align: center; /* Center the image */
+}
+
+.hero-image img {
+  max-width: 500px; /* Adjust as needed */
+  border-radius: 50%; /* Make it circular */
+  justify-content: right;
+}
+
+
+.cta-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff; /* Blue button */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+section {
+    padding: 3rem 0;
+    text-align: center; /* Center the section content */
+}
+
+h2 {
+    margin-bottom: 1rem;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive grid */
+    gap: 20px;
+    padding: 20px;
+}
+
+.project {
+    border: 1px solid #ddd;
+    padding: 1rem;
+    border-radius: 8px;
+    overflow: hidden; /* Hide overflowing image */
+}
+
+.project img {
+    justify-content: center;
+    width: 80%;
+    height: auto;
+    display: block; /* Prevents space below image */
+    border-radius: 8px 8px 0 0; /* Round top corners */
+}
+
+.project h3 {
+    margin-top: 1rem;
+}
+
+.project a {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+#skills ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto; /* Center the list */
+    max-width: 300px; /* Set a maximum width */
+}
+#skills li img {
+    width: 30px;
+}
+#skills li {
+    margin-bottom: 0.5rem;
+}
+
+footer {
+    background-color: #333; /* Dark footer */
+    color: #fff; /* White text in footer */
+    text-align: center;
+    padding: 1rem 0;
+    position: relative; /* Allows for absolute positioning of the contact info */
+}
+form label {
+    text-align: left;
+} 
+
+
+form input, form textarea {
+    width: 50%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  form button {
+    background: #007BFF;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+  
+  form button:hover {
+    background: #0056b3;
+  }
+  
+
+.contact-info {
+    list-style: none;
+    padding: 0;
+    margin: 20px auto; /* Center the list */
+    max-width: 300px; /* Set a maximum width */
+}
+
+.contact-info li {
+    margin-bottom: 10px;
+}
+
+.contact-info a {
+    color: #fff; /* Dark gray link color */
+    text-decoration: none;
+}
+
+.contact-info i {
+    margin-right: 5px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    #hero {
+        flex-direction: column; /* Stack hero content and image vertically */
+        text-align: center; /* Center text in hero on smaller screens */
+    }
+
+    .hero-image img {
+        max-width: 200px; /* Smaller image on smaller screens */
+    }
+}
